@@ -38,7 +38,7 @@ its processing as a hosted service requires a separate paid agreement.
 
 ## What you can do
 
-Explore **50 audio modules and four instrument engines**, with editable
+Explore **50 audio modules, eight synth engines and a sampler**, with editable
 processing chains and automation.
 
 | Work on | Tools at your agent's disposal |
@@ -47,12 +47,25 @@ processing chains and automation.
 | **Space and modulation** | Algorithmic and convolution reverbs, clean, tape and bucket-brigade delays, digital and analog chorus, phaser, tremolo and vibrato. |
 | **Character and textures** | Saturation and multiband saturation, tape, tube and transformer processing, lo-fi; pitch shifting and correction, granular effects, spectral freeze, ring modulation and frequency shifting. |
 | **MIDI composition** | Author notes, chords, bass lines and drum patterns. Quantize, humanize, shape velocities and import or export `.mid` files. |
-| **Sound design** | Analog, FM and wavetable synthesizers, plus a multi-zone sampler. Start from editable presets or build layered instruments from scratch. |
+| **Sound design** | Analog, FM, six-operator FM, wavetable, string, modal, additive and granular synthesis. Start with one of 46 editable presets or layer synths with your own samples. |
 | **Arrangement and routing** | Automate levels, pan and effect parameters through the song. Build buses, shared effects, sidechains, stereo doubles and harmonies. |
 | **Analysis and delivery** | Inspect loudness, true peak, spectrum, tempo, pitch, key and sections. Compare renders and export a full mix or individual stems. |
 
 Saved projects retain notes, instruments, routing, effects and automation.
 Ask for a specific revision and continue from where you left off.
+
+### New in 2.1
+
+- **46 instrument presets.** Ask for a soft polyphonic pad, a bass with
+  more attack, a string section or a drum kit. Each preset includes a
+  suggested register and playing controls.
+- **Eight synthesis engines.** Add plucked strings, resonant textures,
+  six-operator FM, additive tones and granular layers to existing projects.
+- **Per-note expression and tuning.** Shape pitch, pressure and timbre
+  independently with MPE and use Scala scales and keyboard mappings.
+
+Earlier projects open in 2.1. Keep a copy before saving projects that use
+the new instrument features if you also work with an earlier version.
 
 ### New in 2.0
 
@@ -113,7 +126,7 @@ Voice-keyed sidechain compression keeps the music responsive to speech.
 
 ## Get started
 
-Download DSPark Studio 2.0.4 for your system:
+Download DSPark Studio 2.1.0 for your system:
 
 | Platform | Download |
 |---|---|
